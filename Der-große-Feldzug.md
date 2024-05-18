@@ -1,4 +1,0 @@
-
-Ein großes Heer an furchterregenden, menschenähnlichen, orange-häutigen Kriegern hat Angst und Schrecken entlang der gesamten Trümmerküste verbreitet. Sie tauchten ganz plötzlich mitten in den Dünen der Rainbühler Ebene auf und schnitten den Weg nach Lettov ab. Lettovs Bewohner mussten in die umliegenden Wälder fliehen, um der Zerstörungswut zu entkommen.
-
-Das Heer marschierte unaufhaltsam weiter, die übrigen Dörfer sind jedoch wie durch ein Wunder gänzlich verschont geblieben. Nach dem Massaker auf der Schädelhöhe besetzten die Eroberer den Gulthias-Wald, zogen aber nach wenigen Wochen wieder entlang der neuen Passstraße weiter.
